@@ -1,0 +1,68 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# AI Model Weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Research Data
+backend/test_images/
+backend/outputs/
+backend/uploads/
+backend/datasets/
+backend/runs/
+
+# Backup and Installation
+backups/
+v1_patch/
+*.zip
+*.bak
+*.bak*
+*.backup
+
+# Security
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Editor and System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.log
+*.tmp
+*.cache
+
+# Development and API Test Artifacts
+backend/*_api_result.json
+backend/*_api_test.json
+backend/test_*.py
+backend/patch_*.py
+backend/install_*.py
+backend/inspect_*.py
+backend/requirements-backup.txt
+
+# Frontend Development Artifacts
+frontend/patch_*.py
+frontend/*_inspection.txt
+

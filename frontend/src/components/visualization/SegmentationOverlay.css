@@ -1,0 +1,168 @@
+
+.segmentation-overlay {
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+
+  box-sizing: border-box;
+}
+
+
+.segmentation-overlay-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #dce5e7;
+}
+
+
+.segmentation-overlay-header h3 {
+  margin: 0 0 6px;
+
+  color: #155e68;
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+.segmentation-overlay-header p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+
+.segmentation-instance-count {
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  background: #e8f1f2;
+  color: #155e68;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+.segmentation-overlay-svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  max-height: 650px;
+
+  overflow: hidden;
+
+  background: #111827;
+}
+
+
+.segmentation-overlay-svg polygon {
+  cursor: crosshair;
+
+  transition: fill-opacity 0.15s ease;
+}
+
+
+.segmentation-overlay-svg polygon:hover {
+  stroke-width: 3;
+}
+
+
+.segmentation-overlay-footer {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 14px 16px;
+
+  border-top: 1px solid #dce5e7;
+
+  background: #f8fafb;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+.segmentation-overlay-footer strong {
+  color: #155e68;
+
+  font-weight: 600;
+}
+
+
+.segmentation-overlay-note {
+  padding: 12px 16px;
+
+  border-top: 1px solid #e2e8f0;
+
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+.segmentation-empty {
+  padding: 18px;
+
+  background: #fffbeb;
+
+  color: #92400e;
+
+  font-size: 13px;
+
+  text-align: center;
+}
+
+
+.segmentation-overlay-error {
+  padding: 24px;
+
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+
+  background: #fef2f2;
+  color: #b91c1c;
+
+  text-align: center;
+}
+
+
+@media (max-width: 640px) {
+
+  .segmentation-overlay-footer {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .segmentation-overlay-header {
+    padding: 14px;
+  }
+
+}

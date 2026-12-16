@@ -1,0 +1,137 @@
+.pipeline-distribution {
+  background: #fff;
+  border: 1px solid #dce5e7;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 20px 0;
+  color: #173c46;
+}
+
+.pipeline-distribution h3 {
+  color: #155e63;
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.pipeline-distribution > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.pd-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pd-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: #f5f8f9;
+  border: 1px solid #e0e8eb;
+  border-radius: 10px;
+}
+
+.pd-metric span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.pd-metric strong {
+  font-size: 26px;
+  color: #155e63;
+}
+
+.pd-chart {
+  margin: 24px 0;
+}
+
+.pipeline-distribution h4 {
+  color: #155e63;
+  font-size: 15px;
+  margin: 16px 0;
+}
+
+.pd-chart-row {
+  margin: 12px 0;
+}
+
+.pd-chart-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.pd-track {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.pd-fill {
+  height: 100%;
+  background: #16867e;
+  border-radius: 5px;
+}
+
+.pd-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #dce5e7;
+  border-radius: 9px;
+}
+
+.pd-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.pd-table th {
+  background: #155e63;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.pd-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pd-table tbody tr:nth-child(even) {
+  background: #f5f8f9;
+}
+
+.pd-table tfoot {
+  background: #e4f1ef;
+  font-weight: 700;
+}
+
+.pd-note {
+  background: #edf3f6;
+  color: #526779;
+  padding: 14px;
+  margin-top: 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+  .pd-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .pd-metrics {
+    grid-template-columns: 1fr;
+  }
+}

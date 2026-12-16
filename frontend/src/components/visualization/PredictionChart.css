@@ -1,0 +1,353 @@
+
+.prediction-chart {
+  width: 100%;
+  min-width: 0;
+
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+
+  box-sizing: border-box;
+}
+
+
+.prediction-chart-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: flex-start;
+
+  flex-wrap: wrap;
+  gap: 14px;
+
+  margin-bottom: 24px;
+}
+
+
+.prediction-chart-header h3 {
+  margin: 0 0 6px;
+
+  color: #155e68;
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+.prediction-chart-header p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+
+.prediction-view-toggle {
+  display: inline-flex;
+
+  gap: 4px;
+  padding: 4px;
+
+  background: #f1f5f9;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+
+.prediction-view-toggle button {
+  padding: 7px 12px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: transparent;
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+
+.prediction-view-toggle button.active {
+  background: #155e68;
+  color: #ffffff;
+}
+
+
+.prediction-view-toggle button:not(.active):hover {
+  background: #e2e8f0;
+}
+
+
+.prediction-view-toggle button:focus-visible {
+  outline: 2px solid #0d9488;
+  outline-offset: 2px;
+}
+
+
+.prediction-chart-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+
+.prediction-item {
+  padding: 12px;
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+
+.prediction-item.top-prediction {
+  background: #f0fdfa;
+
+  border-color: #b8e2dc;
+}
+
+
+.prediction-item-header {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 10px;
+}
+
+
+.prediction-rank {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  flex-shrink: 0;
+
+  border-radius: 6px;
+
+  background: #e8eef0;
+  color: #475569;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+.top-prediction .prediction-rank {
+  background: #155e68;
+  color: #ffffff;
+}
+
+
+.prediction-name-group {
+  display: flex;
+  align-items: center;
+
+  flex: 1;
+  flex-wrap: wrap;
+
+  min-width: 0;
+
+  gap: 7px;
+}
+
+
+.prediction-color-dot {
+  width: 10px;
+  height: 10px;
+
+  border-radius: 3px;
+
+  flex-shrink: 0;
+}
+
+
+.prediction-class-name {
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+
+.prediction-top-label {
+  padding: 3px 7px;
+
+  border-radius: 4px;
+
+  background: #ccfbf1;
+  color: #115e59;
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+.prediction-score {
+  color: #155e68;
+
+  font-size: 14px;
+
+  font-variant-numeric: tabular-nums;
+
+  white-space: nowrap;
+}
+
+
+.prediction-bar-track {
+  width: 100%;
+  height: 12px;
+
+  overflow: hidden;
+
+  background: #e8eef0;
+
+  border-radius: 6px;
+}
+
+
+.prediction-bar-fill {
+  height: 100%;
+
+  border-radius: 6px;
+
+  transition: width 0.3s ease;
+}
+
+
+.prediction-chart-scale {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin: 8px 12px 24px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+}
+
+
+.prediction-summary-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+
+.prediction-summary-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+  padding: 16px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  background: #f8fafb;
+}
+
+
+.prediction-summary-card span {
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+.prediction-summary-card strong {
+  color: #155e68;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  overflow-wrap: anywhere;
+}
+
+
+.prediction-warning {
+  margin-top: 16px;
+  padding: 12px;
+
+  background: #fffbeb;
+
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+
+  color: #92400e;
+
+  font-size: 13px;
+}
+
+
+.prediction-chart-note {
+  margin-top: 18px;
+  padding: 12px;
+
+  background: #f1f5f9;
+
+  border-radius: 8px;
+
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+.prediction-chart-empty {
+  padding: 24px;
+
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+
+  background: #f8fafb;
+
+  color: #64748b;
+
+  text-align: center;
+}
+
+
+@media (max-width: 480px) {
+
+  .prediction-chart {
+    padding: 14px;
+  }
+
+  .prediction-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prediction-top-label {
+    display: none;
+  }
+
+  .prediction-class-name {
+    font-size: 12px;
+  }
+
+}

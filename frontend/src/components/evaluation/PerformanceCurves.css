@@ -1,0 +1,361 @@
+
+.pfc-panel {
+  background: #ffffff;
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+  padding: 24px;
+  color: #243746;
+  min-width: 0;
+}
+
+.pfc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.pfc-header h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.pfc-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.pfc-source {
+  background: #f1f5f6;
+  border: 1px solid #dce5e7;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 11px;
+  color: #52656c;
+  white-space: nowrap;
+}
+
+.pfc-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.pfc-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 18px;
+  background: #f8fafb;
+  border: 1px solid #dce5e7;
+  border-radius: 9px;
+}
+
+.pfc-summary-card > span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.pfc-summary-card > strong {
+  color: #155e68;
+  font-size: 27px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pfc-summary-card > small {
+  font-size: 11px;
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+
+.pfc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e9eff1;
+}
+
+.pfc-tab {
+  border: 1px solid #dce5e7;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #52656c;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.pfc-tab:hover {
+  border-color: #155e68;
+}
+
+.pfc-tab.active {
+  background: #155e68;
+  color: #ffffff;
+  border-color: #155e68;
+}
+
+.pfc-controls {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.pfc-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-width: 180px;
+  font-size: 12px;
+  color: #52656c;
+}
+
+.pfc-controls select,
+.pfc-controls button {
+  padding: 10px 12px;
+  border: 1px solid #dce5e7;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #243746;
+  font-size: 12px;
+}
+
+.pfc-controls button {
+  cursor: pointer;
+}
+
+.pfc-controls button:hover {
+  border-color: #155e68;
+}
+
+.pfc-chart-scroll {
+  overflow-x: auto;
+  margin-top: 24px;
+}
+
+.pfc-chart {
+  width: 100%;
+  min-width: 500px;
+  display: block;
+}
+
+.pfc-axis-label {
+  fill: #64748b;
+  font-size: 11px;
+}
+
+.pfc-axis-title {
+  fill: #52656c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pfc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  margin: 16px 0 20px;
+}
+
+.pfc-legend label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #52656c;
+  cursor: pointer;
+}
+
+.pfc-legend input,
+.pfc-maximum-control input {
+  accent-color: #155e68;
+}
+
+.pfc-legend-color {
+  width: 15px;
+  height: 4px;
+  border-radius: 3px;
+}
+
+.pfc-maximum-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #52656c;
+  margin-bottom: 20px;
+}
+
+.pfc-inspector {
+  background: #f5f8f9;
+  border: 1px solid #dce5e7;
+  border-radius: 9px;
+  padding: 18px;
+}
+
+.pfc-inspector-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.pfc-inspector-header strong {
+  color: #155e68;
+  font-size: 16px;
+}
+
+.pfc-inspector input[type="range"] {
+  width: 100%;
+  accent-color: #155e68;
+  margin: 18px 0;
+}
+
+.pfc-table-scroll {
+  overflow-x: auto;
+}
+
+.pfc-table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pfc-table th {
+  background: #e9eff1;
+  color: #52656c;
+  font-weight: 600;
+  padding: 12px;
+  text-align: right;
+}
+
+.pfc-table td {
+  background: #ffffff;
+  padding: 12px;
+  border-bottom: 1px solid #e9eff1;
+  text-align: right;
+}
+
+.pfc-table th:first-child,
+.pfc-table td:first-child {
+  text-align: left;
+}
+
+.pfc-table-color {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.pfc-inspector > p {
+  margin: 12px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+.pfc-analysis {
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px solid #dce5e7;
+  border-radius: 9px;
+}
+
+.pfc-analysis h3 {
+  font-size: 15px;
+  font-weight: 650;
+  margin: 0 0 12px;
+}
+
+.pfc-analysis p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #52656c;
+  margin: 8px 0;
+}
+
+.pfc-information {
+  background: #f1f5f6;
+  border-radius: 7px;
+  padding: 12px;
+  margin-top: 12px;
+  color: #52656c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pfc-note {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #64748b;
+  margin: 18px 0 0;
+}
+
+.pfc-empty {
+  min-height: 240px;
+  padding: 24px;
+  border: 1px dashed #dce5e7;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.pfc-empty > span {
+  font-size: 50px;
+  color: #94a3b8;
+}
+
+.pfc-empty h3 {
+  font-size: 15px;
+  color: #52656c;
+  margin: 12px 0 6px;
+}
+
+.pfc-empty p {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0;
+}
+
+@media (max-width: 1000px) {
+  .pfc-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .pfc-panel {
+    padding: 16px;
+  }
+
+  .pfc-header {
+    flex-direction: column;
+  }
+
+  .pfc-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pfc-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

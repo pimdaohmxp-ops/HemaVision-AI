@@ -1,0 +1,348 @@
+
+.classification-results {
+  width: 100%;
+  min-width: 0;
+
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+
+  box-sizing: border-box;
+}
+
+
+.classification-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: flex-start;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+
+.classification-header h3 {
+  margin: 0 0 6px;
+
+  color: #155e68;
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+.classification-header p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+
+.classification-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+.classification-badge.accepted {
+  background: #dcfce7;
+  color: #166534;
+}
+
+
+.classification-badge.rejected {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+
+.classification-main {
+  display: grid;
+
+  grid-template-columns:
+    minmax(120px, 180px)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 24px;
+
+  margin-bottom: 24px;
+}
+
+
+.classification-image-panel {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+.classification-image {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  object-fit: contain;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  background: #f8fafb;
+}
+
+
+.classification-image-panel span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+
+.classification-prediction {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  gap: 10px;
+}
+
+
+.classification-label {
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+.classification-class-name {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  overflow-wrap: anywhere;
+
+  margin-bottom: 8px;
+}
+
+
+.classification-color-dot {
+  width: 13px;
+  height: 13px;
+
+  border-radius: 4px;
+
+  flex-shrink: 0;
+}
+
+
+.classification-confidence {
+  color: #155e68;
+
+  font-size: 36px;
+  font-weight: 700;
+
+  line-height: 1.2;
+}
+
+
+.classification-confidence-track {
+  position: relative;
+
+  width: 100%;
+  height: 12px;
+
+  background: #e8eef0;
+
+  border-radius: 8px;
+}
+
+
+.classification-confidence-bar {
+  height: 100%;
+
+  border-radius: 8px;
+
+  transition: width 0.3s ease;
+}
+
+
+.classification-threshold-marker {
+  position: absolute;
+
+  top: -4px;
+
+  width: 2px;
+  height: 20px;
+
+  background: #334155;
+
+  transform: translateX(-50%);
+}
+
+
+.classification-scale {
+  display: flex;
+
+  justify-content: space-between;
+
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+
+.classification-stat-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+
+.classification-stat-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  padding: 16px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  background: #f8fafb;
+}
+
+
+.classification-stat-card span {
+  color: #64748b;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+
+.classification-stat-card strong {
+  color: #155e68;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  overflow-wrap: anywhere;
+}
+
+
+.classification-stat-card
+.classification-small-value {
+  font-size: 20px;
+}
+
+
+.classification-warning {
+  margin-top: 20px;
+  padding: 16px;
+
+  background: #fffbeb;
+
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+
+  color: #92400e;
+}
+
+
+.classification-warning strong {
+  font-size: 14px;
+}
+
+
+.classification-warning p {
+  margin: 6px 0 0;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+.classification-note {
+  margin-top: 18px;
+  padding: 12px;
+
+  background: #f1f5f9;
+
+  border-radius: 8px;
+
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+.classification-error {
+  padding: 20px;
+
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+
+  background: #fef2f2;
+  color: #b91c1c;
+
+  text-align: center;
+}
+
+
+@media (max-width: 640px) {
+
+  .classification-main {
+    grid-template-columns: 1fr;
+  }
+
+  .classification-image-panel {
+    max-width: 220px;
+
+    margin: 0 auto;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .classification-results {
+    padding: 14px;
+  }
+
+  .classification-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

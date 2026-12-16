@@ -1,0 +1,133 @@
+.pipeline-summary {
+  background: #fff;
+  border: 1px solid #dce5e7;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 20px 0;
+  color: #173c46;
+}
+
+.pipeline-summary h3 {
+  color: #155e63;
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.pipeline-description {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.pipeline-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pipeline-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #f5f8f9;
+  border: 1px solid #e0e8eb;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.pipeline-metric span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.pipeline-metric strong {
+  color: #155e63;
+  font-size: 28px;
+}
+
+.pipeline-section {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.pipeline-section h4 {
+  color: #155e63;
+  margin: 0 0 12px;
+}
+
+.pipeline-stage {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.pipeline-step {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+}
+
+.pipeline-stage-name {
+  flex: 1;
+}
+
+.pipeline-status {
+  font-size: 12px;
+  text-align: right;
+}
+
+.pipeline-summary .done {
+  color: #15803d;
+}
+
+.pipeline-summary .warning {
+  color: #b45309;
+}
+
+.pipeline-summary .skipped {
+  color: #64748b;
+}
+
+.pipeline-parameter {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf2f4;
+  font-size: 13px;
+}
+
+.pipeline-parameter span {
+  color: #64748b;
+}
+
+.pipeline-notice {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+  padding: 14px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1100px) {
+  .pipeline-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .pipeline-metrics {
+    grid-template-columns: 1fr;
+  }
+}

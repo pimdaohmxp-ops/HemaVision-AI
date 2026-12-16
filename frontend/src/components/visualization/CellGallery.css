@@ -1,0 +1,172 @@
+.cell-gallery {
+  background: #fff;
+  border: 1px solid #dce5e7;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 20px 0;
+  color: #173c46;
+}
+
+.cell-gallery h3 {
+  color: #155e63;
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.cell-gallery header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.cell-gallery-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.cell-gallery-toolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.cell-gallery-toolbar select {
+  border: 1px solid #dce5e7;
+  border-radius: 7px;
+  background: #fff;
+  color: #173c46;
+  padding: 9px 12px;
+}
+
+.cell-gallery-count {
+  font-size: 12px;
+  color: #64748b;
+  margin-left: auto;
+}
+
+.cell-gallery-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.cell-gallery-card {
+  border: 1px solid #dce5e7;
+  border-radius: 10px;
+  overflow: hidden;
+  align-self: start;
+}
+
+.cell-gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #f5f8f9;
+}
+
+.cell-gallery-body {
+  padding: 14px;
+}
+
+.cell-gallery-id {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.cell-gallery-body h4 {
+  margin: 7px 0 14px;
+  color: #155e63;
+  font-size: 15px;
+}
+
+.cell-gallery-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  padding: 5px 0;
+}
+
+.cell-gallery-detail span {
+  color: #64748b;
+}
+
+.cell-gallery-high,
+.cell-gallery-low {
+  padding: 7px;
+  margin: 12px 0;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cell-gallery-high {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.cell-gallery-low {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.cell-gallery-review {
+  font-size: 12px;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.cell-gallery-button {
+  width: 100%;
+  border: 1px solid #155e63;
+  border-radius: 6px;
+  background: #fff;
+  color: #155e63;
+  padding: 9px;
+  margin-top: 14px;
+  cursor: pointer;
+}
+
+.cell-gallery-predictions {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cell-gallery-track {
+  height: 5px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.cell-gallery-track div {
+  height: 100%;
+  background: #16867e;
+}
+
+.cell-gallery-empty {
+  padding: 36px 16px;
+  text-align: center;
+  background: #f5f8f9;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+}
+
+.cell-gallery-empty strong {
+  color: #155e63;
+}
+
+.cell-gallery-empty p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 0;
+}

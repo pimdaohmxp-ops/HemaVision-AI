@@ -1,0 +1,522 @@
+
+.annotation-overlay {
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #dce5e7;
+  border-radius: 12px;
+
+  box-sizing: border-box;
+}
+
+
+.annotation-header {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 20px;
+}
+
+
+.annotation-header h3 {
+  margin: 0 0 6px;
+
+  color: #155e68;
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+.annotation-header p {
+  margin: 0;
+
+  color: #64748b;
+  font-size: 13px;
+}
+
+
+.annotation-type {
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  background: #e8f1f2;
+  color: #155e68;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+.annotation-stat-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 10px;
+
+  padding: 0 20px 20px;
+}
+
+
+.annotation-stat-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  padding: 14px;
+
+  background: #f8fafb;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+
+.annotation-stat-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+.annotation-stat-card strong {
+  color: #155e68;
+
+  font-size: 26px;
+  font-weight: 700;
+}
+
+
+.annotation-stat-card .annotation-pending {
+  color: #d97706;
+}
+
+
+.annotation-stat-card .annotation-approved {
+  color: #16a34a;
+}
+
+
+.annotation-stat-card .annotation-rejected {
+  color: #dc2626;
+}
+
+
+.annotation-svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  max-height: 650px;
+
+  overflow: hidden;
+
+  background: #111827;
+}
+
+
+.annotation-shape {
+  cursor: pointer;
+}
+
+
+.annotation-toolbar {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 14px 20px;
+
+  background: #f8fafb;
+
+  border-bottom: 1px solid #dce5e7;
+
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+.annotation-toolbar strong {
+  color: #155e68;
+}
+
+
+.annotation-toolbar label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  cursor: pointer;
+}
+
+
+.annotation-toolbar input {
+  accent-color: #155e68;
+}
+
+
+.annotation-content {
+  padding: 20px;
+}
+
+
+.annotation-content h4 {
+  margin: 0 0 16px;
+
+  color: #334155;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+.annotation-selected {
+  padding: 16px;
+
+  margin-bottom: 24px;
+
+  background: #f0fdfa;
+
+  border: 1px solid #b8e2dc;
+  border-radius: 10px;
+}
+
+
+.annotation-detail-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+
+.annotation-detail-grid > div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+
+  min-width: 0;
+
+  padding: 12px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce5e7;
+  border-radius: 8px;
+}
+
+
+.annotation-detail-grid span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+.annotation-detail-grid strong {
+  color: #155e68;
+
+  font-size: 15px;
+
+  overflow-wrap: anywhere;
+}
+
+
+.annotation-actions {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin-top: 16px;
+}
+
+
+.annotation-actions button {
+  flex: 1;
+
+  min-width: 100px;
+
+  padding: 10px 12px;
+
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+.annotation-approve-button {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+
+.annotation-reject-button {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+
+.annotation-actions .annotation-reset-button {
+  background: #ffffff;
+  color: #475569;
+
+  border-color: #cbd5e1;
+}
+
+
+.annotation-actions button:hover:not(:disabled) {
+  filter: brightness(0.94);
+}
+
+
+.annotation-actions button:disabled {
+  opacity: 0.45;
+
+  cursor: not-allowed;
+}
+
+
+.annotation-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+
+.annotation-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  color: #334155;
+  font-size: 13px;
+}
+
+
+.annotation-table th,
+.annotation-table td {
+  padding: 12px;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.annotation-table thead {
+  background: #155e68;
+  color: #ffffff;
+}
+
+
+.annotation-table tbody tr:nth-child(even) {
+  background: #f8fafb;
+}
+
+
+.annotation-table tbody tr:hover {
+  background: #edf5f5;
+}
+
+
+.annotation-table tbody
+.annotation-row-selected {
+  background: #d9f3ef;
+}
+
+
+.annotation-select-button {
+  padding: 4px 8px;
+
+  background: #ffffff;
+  color: #155e68;
+
+  border: 1px solid #b6cdd0;
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+.annotation-table-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+.annotation-color-dot {
+  width: 10px;
+  height: 10px;
+
+  flex-shrink: 0;
+
+  border-radius: 3px;
+}
+
+
+.annotation-status {
+  display: inline-block;
+
+  padding: 5px 9px;
+
+  border-radius: 12px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+
+.annotation-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+
+.annotation-status.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+
+.annotation-status.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+
+.annotation-note {
+  margin-top: 18px;
+
+  padding: 12px;
+
+  background: #f1f5f9;
+
+  border-radius: 8px;
+
+  color: #64748b;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+.annotation-error {
+  padding: 24px;
+
+  background: #fef2f2;
+  color: #b91c1c;
+
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+
+  text-align: center;
+}
+
+
+@media (max-width: 640px) {
+
+  .annotation-stat-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .annotation-content {
+    padding: 14px;
+  }
+
+}
+
+
+@media (max-width: 400px) {
+
+  .annotation-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* V2.08.7.4 - AI confidence and human review */
+
+.ai-confidence-high,
+.ai-confidence-low,
+.ai-confidence-unknown {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ai-confidence-high {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.ai-confidence-low {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.ai-confidence-unknown {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.annotation-confidence-note {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 8px 0 16px;
+}
+
+.annotation-table-wrapper {
+  overflow-x: auto;
+}
+
+.annotation-table {
+  min-width: 680px;
+}

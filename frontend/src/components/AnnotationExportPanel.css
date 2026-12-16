@@ -1,0 +1,141 @@
+.annotation-export-panel {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #dce7e8;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #173c43;
+}
+
+.annotation-export-panel h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.annotation-export-panel p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.export-review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.export-review-grid > div {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.export-review-grid span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.export-review-grid strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.export-approved { color: #15803d; }
+.export-pending { color: #b45309; }
+.export-rejected { color: #dc2626; }
+
+.export-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.export-progress-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e2e8f0;
+}
+
+.export-progress-track > div {
+  height: 100%;
+  background: #168b7a;
+  transition: width 0.2s ease;
+}
+
+.export-mode {
+  margin-top: 22px;
+}
+
+.export-mode label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.export-mode select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #173c43;
+}
+
+.export-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.export-confirmation input {
+  margin-top: 4px;
+  accent-color: #168b7a;
+}
+
+.export-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.export-actions button {
+  padding: 12px 16px;
+  border: 1px solid #176c70;
+  border-radius: 8px;
+  background: #176c70;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.export-actions button:disabled {
+  background: #e2e8f0;
+  border-color: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.export-error {
+  margin-top: 14px;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.export-note {
+  margin-top: 18px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #64748b;
+}
